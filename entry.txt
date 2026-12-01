@@ -1,0 +1,1 @@
+The build isn't failing, it's blushing — every test showed up at midnight just to watch me explain my last commit message: 'final fix, trust me.'
